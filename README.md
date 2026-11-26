@@ -12,6 +12,10 @@ Contreras Tapia, a partir del fork
 nombres de formato, su tabla de letras y su algoritmo, y agrega la tabla de motos con M, N y Q
 del instructivo vigente, los formatos del Decreto 114, `verify/1` y `pad_moto/1`.
 
+Versión Node.js equivalente, con la misma lógica y los mismos tests:
+[`arlhey87/patente-chilena-dv`](https://github.com/arlhey87/patente-chilena-dv)
+(`@arlhey87/patente-chilena-dv`).
+
 ### Supported ppu formats ###
 
 | Tipo      | Formato   | Ejemplo            | `format.name`    |
