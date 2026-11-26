@@ -123,6 +123,18 @@ Para una entrada de usuario, normaliza la moto antes de validar:
 Cuando el Registro Civil publique las letras o el DV de estos formatos, basta con ajustar
 `@letras_decreto_114` en `lib/ex_ppu.ex` y la exclusión en `verify/1`.
 
+### Arquitectura ###
+
+![Arquitectura de ex_ppu_chilena_dv](docs/diagramas/ex_ppu_chilena_dv-arquitectura.svg)
+
+API pública, pipeline interno, tablas de letras y fuente de cada regla (normativa pública o
+supuesto provisional).
+
+![Componentes de ExPPU.validate/1 y verify/1](docs/diagramas/ex_ppu_chilena_dv-componentes.svg)
+
+Pasos de `validate/1` y `verify/1`: normalización, detección de formato según el largo, tabla de
+letras que se usa en cada caso, módulo 11 y propagación de errores.
+
 ### Tests ###
 
 ```bash
