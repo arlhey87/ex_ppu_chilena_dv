@@ -70,6 +70,55 @@ ExPPU.verify("BBBB01-5")  # {:error, %{error: "Dígito verificador inválido", p
 "YZG52" |> ExPPU.pad_moto() |> ExPPU.validate()
 ```
 
+### Formatos del Decreto 114: uso práctico ###
+
+El Decreto 114 (Diario Oficial 16-01-2026) modificó el artículo 2º bis del DS 53: las
+combinaciones `LLLL.NN` (autos) pasarán a `LLLLL.N`, y las `LLL.NN` (motos) a `LLLL.N`, **recién
+cuando el Registro Civil declare agotadas las actuales mediante un acto administrativo**. Mientras
+eso no ocurra, una patente con esos formatos no debería existir, y el decreto no define sus letras
+ni su DV. Por eso la librería los trata como provisionales:
+
+| Función      | Con `auto2026Format` / `moto2026Format`                                   |
+|--------------|---------------------------------------------------------------------------|
+| `validate/1` | Los acepta y calcula un DV provisional (mismas letras y algoritmo que `LLLL.NN`). |
+| `verify/1`   | Los acepta sin comparar el DV digitado, porque no hay algoritmo oficial.   |
+| `pad_moto/1` | No rellena `LLLL.N`: esa moto siempre tiene 5 caracteres.                 |
+
+Cada sistema decide qué hacer con ellos según `format.name`:
+
+```elixir
+@provisionales ["auto2026Format", "moto2026Format"]
+
+# 1. Aceptarlos (comportamiento por defecto): sirve para registrar vehículos nuevos apenas
+#    el Registro Civil empiece a emitirlos, sin esperar una nueva versión de la librería.
+ExPPU.validate("BBBBB1")
+# {:ok, %{ppu: "BBBBB1", dv: "6", format: %{name: "auto2026Format", type: "LLLLL.N"}, ...}}
+
+# 2. Rechazarlos hasta que el Registro Civil los active: evita aceptar como válida una
+#    patente mal digitada que por casualidad calza con el formato nuevo.
+def validar_vigente(ppu) do
+  case ExPPU.validate(ppu) do
+    {:ok, %{format: %{name: name}}} when name in @provisionales ->
+      {:error, %{error: "Formato de patente aún no emitido", ppu: ppu}}
+
+    resultado ->
+      resultado
+  end
+end
+
+# 3. Aceptarlos, pero sin mostrar ni comparar el DV como si fuera oficial.
+case ExPPU.verify(entrada) do
+  {:ok, %{format: %{name: name}} = ppu} when name in @provisionales -> {:ok, Map.put(ppu, :dv, nil)}
+  resultado -> resultado
+end
+```
+
+Para una entrada de usuario, normaliza la moto antes de validar:
+`entrada |> ExPPU.pad_moto() |> ExPPU.verify()`.
+
+Cuando el Registro Civil publique las letras o el DV de estos formatos, basta con ajustar
+`@letras_decreto_114` en `lib/ex_ppu.ex` y la exclusión en `verify/1`.
+
 ### Tests ###
 
 ```bash
