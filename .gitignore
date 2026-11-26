@@ -1,0 +1,16 @@
+# Mix build artifacts and dependencies
+/_build/
+/deps/
+/cover/
+/doc/
+/.fetch
+erl_crash.dump
+*.ez
+ex_ppu-*.tar
+/tmp/
+.elixir_ls/
+*.DS_Store
+
+# Local Claude Code context (not versioned)
+CLAUDE.md
+.claude/

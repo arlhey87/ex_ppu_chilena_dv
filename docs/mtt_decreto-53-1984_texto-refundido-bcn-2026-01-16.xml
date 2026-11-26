@@ -1,0 +1,435 @@
+<?xml version="1.0" encoding="UTF-8"?><Norma xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns="http://www.leychile.cl/esquemas" xsi:schemaLocation="http://www.leychile.cl/esquemas http://www.leychile.cl/esquemas/EsquemaIntercambioNorma-v1-0.xsd" normaId="133287" esTratado="no tratado" fechaVersion="2026-01-16" SchemaVersion="1.0" derogado="no derogado">
+  <Identificador fechaPromulgacion="1984-04-25" fechaPublicacion="1984-05-29">
+    <TiposNumeros>
+      <TipoNumero>
+        <Tipo>Decreto</Tipo>
+        <Numero>53</Numero>
+      </TipoNumero>
+    </TiposNumeros>
+    <Organismos>
+      <Organismo>MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES</Organismo>
+      <Organismo>SUBSECRETARIA DE TRANSPORTES</Organismo>
+    </Organismos>
+  </Identificador>
+  <Metadatos>
+    <TituloNorma>DICTA NORMAS PARA LA PLACA PATENTE UNICA DE VEHICULOS MOTORIZADOS Y REMOLQUES Y SEMIRREMOLQUES QUE INDICA</TituloNorma>
+    
+    
+    
+    <IdentificacionFuente>Diario Oficial</IdentificacionFuente>
+    <NumeroFuente>31882</NumeroFuente>
+  </Metadatos>
+  <Encabezado fechaVersion="2004-02-10" derogado="no derogado">
+    <Texto>
+DICTA NORMAS PARA LA PLACA PATENTE UNICA DE VEHICULOS
+MOTORIZADOS Y REMOLQUES Y SEMIRREMOLQUES QUE INDICA     
+N&#250;m. 53.- Santiago, 25 de Abril de 1984.- Vistos: Lo
+dispuesto por el art&#237;culo 46&#186; de la Ley de Tr&#225;nsito, N&#186;
+18.290, en relaci&#243;n con la Ley N&#186; 18.059, y 
+     Considerando,
+
+     Que si bien la Ley N&#186; 18.290 empezar&#225; a regir el d&#237;a
+1&#186; de Enero de 1985, la implementaci&#243;n del sistema de
+placas patente que ella considera, hace necesaria la
+fijaci&#243;n previa de las condiciones que ellas deber&#225;n
+reunir a efectos de su fabricaci&#243;n y distribuci&#243;n
+oportunas,
+
+     Decreto:
+
+</Texto>
+  </Encabezado>
+  <EstructurasFuncionales>
+    <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2015-04-17" derogado="no derogado" idParte="8934533">
+      <Texto>     Art&#237;culo 1&#186;.- Los veh&#237;culos motorizados de cuatro o
+m&#225;s ruedas llevar&#225;n dos placas patente, instaladas en
+lugares visibles del exterior de las partes delantera y
+posterior de sus carrocer&#237;as, respectivamente, sin objetos,
+accesorios o aditamentos que obstaculicen su plena
+percepci&#243;n; los veh&#237;culos de dos o tres ruedas y, los
+remolques y semirremolques que en conformidad a la ley N&#186;
+19.872 deban inscribirse en el Registro Especial de
+Remolques y Semirremolques, llevar&#225;n una sola placa
+patente, la que deber&#225; estar instalada en la parte
+posterior de la carrocer&#237;a y libre de accesorios y
+aditamentos que dificulten su percepci&#243;n.
+</Texto>
+      <Metadatos>
+        <NombreParte presente="si">1 </NombreParte>
+        <TituloParte presente="no">&#160;</TituloParte>
+        
+      </Metadatos>
+    </EstructuraFuncional>
+    <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2013-09-27" derogado="no derogado" idParte="8934534">
+      <Texto>
+     Art&#237;culo 2&#186;.- Las placas patente destinadas a ser
+usadas en veh&#237;culos motorizados de cuatro o m&#225;s ruedas y
+en los remolques y semirremolques que en conformidad a la
+ley N&#186; 19.872 deban inscribirse en el Registro Especial de
+Remolques y Semirremolques, estar&#225;n compuestas de
+combinaciones de cuatro letras y dos d&#237;gitos, dispuestos de
+izquierda a derecha, en el mismo orden. Para los veh&#237;culos
+motorizados de dos o tres ruedas la combinaci&#243;n ser&#225; de
+dos letras y tres d&#237;gitos.
+     Entre las letras y d&#237;gitos ir&#225; un sello que
+representar&#225; un escudo salvo en las placas para veh&#237;culos
+de 2 o 3 ruedas las que llevar&#225;n un punto en la misma
+ubicaci&#243;n.
+     En la parte inferior central de las placas ir&#225;
+inscrita la palabra "Chile", con excepci&#243;n de aqu&#233;llas
+para veh&#237;culos de 2 o 3 ruedas en que la misma palabra ir&#225;
+en la parte superior central.
+     Las placas llevar&#225;n una orla que encierre las
+indicaciones antes se&#241;aladas.
+
+     INCISOS QUINTO Y SEXTO SUPRIMIDOS
+
+     En la placa patente &#250;nica, las letras de las
+combinaciones se presentar&#225;n en grupos de a dos, separadas
+por un punto ubicado a la misma altura del sello a que alude
+el inciso segundo anterior.
+
+
+
+</Texto>
+      <Metadatos>
+        <NombreParte presente="si">2 </NombreParte>
+        <TituloParte presente="no">&#160;</TituloParte>
+        
+      </Metadatos>
+    </EstructuraFuncional>
+    <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2026-01-16" derogado="no derogado" idParte="8934543">
+      <Texto>
+     Art&#237;culo 2&#186; bis.- Las combinaciones de cuatro letras
+y dos d&#237;gitos a que se refiere el art&#237;culo 2&#186; anterior,
+ser&#225;n sustituidas por combinaciones de cinco letras y un
+d&#237;gito, dispuestos de izquierda a derecha, en el mismo
+orden, una vez que el Servicio de Registro Civil e
+Identificaci&#243;n determine, mediante el acto administrativo
+respectivo, que las se&#241;aladas combinaciones de cuatro
+letras y dos d&#237;gitos posibles de utilizar se encuentran
+agotadas.
+     Las combinaciones de dos letras y tres d&#237;gitos a que
+se refiere el inciso primero del art&#237;culo 2&#186; anterior,
+ser&#225;n sustituidas por combinaciones de tres letras y dos
+d&#237;gitos, dispuestos de izquierda a derecha, en el mismo
+orden, una vez que el Servicio de Registro Civil e
+Identificaci&#243;n determine que las se&#241;aladas combinaciones
+de dos letras y tres d&#237;gitos, se encuentren agotadas. De la
+misma manera, las combinaciones de tres letras y dos
+d&#237;gitos a que se refiere el presente art&#237;culo, ser&#225;n
+sustituidas por combinaciones de cuatro letras y un d&#237;gito,
+dispuestos de izquierda a derecha, en el mismo orden, una
+vez que el Servicio de Registro Civil e Identificaci&#243;n
+determine que las se&#241;aladas combinaciones de tres letras y
+dos d&#237;gitos posibles de utilizar, se encuentran agotadas.</Texto>
+      <Metadatos>
+        <NombreParte presente="si">2 BIS</NombreParte>
+        <TituloParte presente="no">&#160;</TituloParte>
+        
+      </Metadatos>
+    </EstructuraFuncional>
+    <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2026-01-16" derogado="no derogado" idParte="8934535">
+      <Texto>
+     Art&#237;culo 3&#186;.- El color de fondo de las placas patente
+ser&#225; blanco y las letras, d&#237;gitos, orla y s&#237;mbolos de
+color negro.
+     Sin embargo, el color de fondo de las placas patente de
+los veh&#237;culos de alquiler, de acuerdo a las modalidades de
+&#233;stos, ser&#225; el siguiente:
+
+a) Naranja para taxi b&#225;sico y de turismo, y
+b) Amarillo para taxi colectivo.
+
+     Las letras, d&#237;gitos, orla y s&#237;mbolos ser&#225;n de color
+negro para taxi b&#225;sico y taxi colectivo, y blanco para taxi
+de turismo.
+     Trat&#225;ndose de camiones y tractocamiones cuyo peso
+bruto vehicular sea igual o superior a 3.860 kilogramos,
+inscritos en el Registro Nacional de Veh&#237;culos Motorizados
+como "hechizos" en los t&#233;rminos establecidos en el n&#250;mero
+1 de la resoluci&#243;n N&#186; 25 de 1993 del Ministerio de
+Transportes y Telecomunicaciones, y aquellos internados al
+pa&#237;s de acuerdo a lo dispuesto en el inciso 2&#186; del
+art&#237;culo 21 de la ley 18.483, el fondo de la placa patente
+ser&#225; de color rojo y las letras, d&#237;gitos, orla y s&#237;mbolo
+ser&#225;n de color blanco.
+     Trat&#225;ndose de veh&#237;culos motorizados de cuatro o m&#225;s
+ruedas, as&#237; como los de dos o tres ruedas, todos
+contemplados en el inciso primero del art&#237;culo 2&#186; del
+presente reglamento, inscritos en el Registro Nacional de
+Veh&#237;culos Motorizados como "el&#233;ctricos" o "h&#237;bridos con
+recarga el&#233;ctrica exterior", el fondo de la placa patente
+ser&#225; de color verde y las letras, d&#237;gitos, orla y s&#237;mbolo
+ser&#225;n de color negro. Con todo, la antedicha obligaci&#243;n no
+resultar&#225; aplicable a los tipos de veh&#237;culos
+individualizados en el inciso 2&#186; precedente, cuyas patentes
+mantendr&#225;n los colores de fondo singularizados en las
+letras a) y b).</Texto>
+      <Metadatos>
+        <NombreParte presente="si">3 </NombreParte>
+        <TituloParte presente="no">&#160;</TituloParte>
+        
+      </Metadatos>
+    </EstructuraFuncional>
+    <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2021-05-17" derogado="no derogado" idParte="8934544">
+      <Texto>
+     Art&#237;culo 3&#186; bis.- El color de fondo de las placas
+patente de los veh&#237;culos del Cuerpo de Bomberos ser&#225; de
+color rojo y letras, d&#237;gitos, orla y s&#237;mbolo ser&#225;n de
+color negro. Entre las letras y d&#237;gitos, ir&#225; un sello en
+relieve que ser&#225; una estrella y las letras de las
+combinaciones se presentar&#225;n en grupo de a dos separadas
+por un punto ubicado a la misma altura del sello
+anteriormente se&#241;alado. Asimismo, en la parte inferior
+central de las placas ir&#225; inscrita la expresi&#243;n "Bomberos
+de Chile", en lugar de la palabra "Chile", a que se refiere
+el inciso tercero, del art&#237;culo 2&#186;.
+     Por su parte, la estrella que separa las letras de los
+d&#237;gitos, deber&#225; inscribirse en una circunferencia de 10 mm
+de di&#225;metro, con un margen de variaci&#243;n de m&#225;s o menos
+5%.
+
+
+
+</Texto>
+      <Metadatos>
+        <NombreParte presente="si">3 BIS</NombreParte>
+        <TituloParte presente="no">&#160;</TituloParte>
+        
+      </Metadatos>
+    </EstructuraFuncional>
+    <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="1999-02-05" derogado="no derogado" idParte="8934536">
+      <Texto>
+     Art&#237;culo 4&#186;.- El color de las placas patente ser&#225;
+reflectante y las propiedades de reflexi&#243;n deber&#225;n tener
+una duraci&#243;n normal de cinco a&#241;os, a lo menos.
+
+
+</Texto>
+      <Metadatos>
+        <NombreParte presente="si">4 </NombreParte>
+        <TituloParte presente="no">&#160;</TituloParte>
+        
+      </Metadatos>
+    </EstructuraFuncional>
+    <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2013-09-27" derogado="no derogado" idParte="8934537">
+      <Texto>     Art&#237;culo 5&#186;.- Las placas ser&#225;n de material met&#225;lico
+con propiedades de resistencia a la corrosi&#243;n, impactos,
+desgarros y tracciones, que las hagan compatibles con una
+duraci&#243;n, en condiciones normales, de, a lo menos, cinco
+a&#241;o.
+     Las placas patentes s&#243;lo podr&#225;n fijarse a la
+carrocer&#237;a del veh&#237;culo de modo tal que no se distorsione
+o dificulte la correcta identificaci&#243;n del c&#243;digo
+asignado.
+</Texto>
+      <Metadatos>
+        <NombreParte presente="si">5 </NombreParte>
+        <TituloParte presente="no">&#160;</TituloParte>
+        
+      </Metadatos>
+    </EstructuraFuncional>
+    <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2021-05-17" derogado="no derogado" idParte="10227567">
+      <Texto>
+     Art&#237;culo 5&#186; bis. - El Ministerio de Transportes y
+Telecomunicaciones, previa consulta al Servicio de Registro
+Civil e Identificaci&#243;n, podr&#225; disponer que, en las placas
+patentes &#250;nicas, se incorporen elementos adicionales de
+seguridad, que disminuyan el riesgo de falsificaci&#243;n o
+adulteraci&#243;n.
+
+</Texto>
+      <Metadatos>
+        <NombreParte presente="si">5 BIS</NombreParte>
+        <TituloParte presente="no">&#160;</TituloParte>
+        
+      </Metadatos>
+    </EstructuraFuncional>
+    <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2015-04-17" derogado="no derogado" idParte="8934538">
+      <Texto>     Art&#237;culo 6&#186;.- En el &#225;ngulo inferior izquierdo de la
+placa patente &#250;nica de los veh&#237;culos de cuatro o m&#225;s
+ruedas se deber&#225; consignar la palabra "Delantera" o
+"Trasera", a fin de indicar d&#243;nde debe emplazarse en la
+carrocer&#237;a del veh&#237;culo; las letras ser&#225;n del tipo
+indicado en el art. 7&#186; de un alto de 5 mm. y un ancho del
+trazo de acuerdo con el tipo de letra con un margen
+variaci&#243;n del 5%; trat&#225;ndose de remolques o
+semirremolques, en dicha ubicaci&#243;n y con las mismas
+especificaciones anteriores se consignar&#225; R/SR.
+</Texto>
+      <Metadatos>
+        <NombreParte presente="si">6 </NombreParte>
+        <TituloParte presente="no">&#160;</TituloParte>
+        
+      </Metadatos>
+    </EstructuraFuncional>
+    <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2021-05-17" derogado="no derogado" idParte="8934539">
+      <Texto>     Art&#237;culo 7&#186;.- Las placas tendr&#225;n forma rectangular
+con puntas redondeadas y sus dimensiones y las de sus
+inscripciones ser&#225;n las siguientes:
+
+A.- Para veh&#237;culos motorizados de cuatro o m&#225;s ruedas y
+remolques y semirremolques que en conformidad a la ley N&#186;
+19.872 deban inscribirse en el mencionado Registro
+Especial.:
+
+     -Largo, 360 mil&#237;metros;
+     -Ancho, 130 mil&#237;metros;
+     -Letras, del tipo Fe-Schrift o F&#228; lschungserschnerende
+
+      Schrift de un alto de 70 mil&#237;metros y un 
+      ancho y espesor del trazo de acuerdo al 
+      tipo de letra;
+     -N&#250;meros, del tipo Fe-Schrift o F&#228; 
+      lschungserschnerende Schrift de un 
+      alto de 66 mil&#237;metros, y un ancho 
+      y espesor del trazo de acuerdo al 
+      tipo de n&#250;mero;
+    - El s&#237;mbolo del escudo no ser&#225; 
+      mayor de 20 por 20 mil&#237;metros 
+      en sus partes m&#225;s alta y ancha, y
+     -Letras de la palabra "Chile" o las 
+      establecidas en el art&#237;culo 3&#176; bis, 
+      del tipo Fe-Schrift o F&#228; 
+      lschungserschnerende Schrift de un 
+      alto de 15 mil&#237;metros.
+     -El punto que separa en grupos de a 
+      dos a las letras de las combinaciones 
+      de cuatro letras y dos d&#237;gitos, no 
+      ser&#225; mayor de 10 mil&#237;metros de di&#225;metro.
+      Todas las dimensiones especificadas 
+      admitir&#225;n un margen de variaci&#243;n 
+      de m&#225;s o menos 5%.
+
+B.- Para veh&#237;culos motorizados de dos o tres ruedas:
+
+     -Largo, 145 mil&#237;metros;
+     -Ancho, 120 mil&#237;metros;
+      Letras, del tipo Fe-Schrift o F&#228; 
+      lschungserschnerende Schrift de un 
+      alto de 34 mil&#237;metros, y un ancho
+      y espesor del trazo de acuerdo al 
+      tipo de la letra;
+     -N&#250;meros del tipo Fe-Schrift o F&#228; 
+      lschungserschnerende Schrift de un 
+      alto de 32 mil&#237;metros, y un ancho
+      y espesor del trazo de acuerdo al 
+      tipo de n&#250;meros;
+     -El punto de separaci&#243;n entre las 
+      letras y d&#237;gitos ser&#225; de 5 
+      mil&#237;metros de di&#225;metro, y 
+     -Letras de la palabra "Chile", del 
+      tipo Fe-Schrift o F&#228; 
+      lschungserschnerende Schrift con 
+      un alto de 10 mil&#237;metros.
+      Las dimensiones especificadas admitir&#225;n un margen de
+variaci&#243;n de m&#225;s o menos 5%.
+
+
+
+
+
+</Texto>
+      <Metadatos>
+        <NombreParte presente="si">7 </NombreParte>
+        <TituloParte presente="no">&#160;</TituloParte>
+        
+      </Metadatos>
+    </EstructuraFuncional>
+    <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2013-09-27" derogado="no derogado" idParte="8934542">
+      <Texto>
+     Art&#237;culo 8&#186; Los duplicados de las placas patentes,
+requeridos en la forma y con los requisitos indicados en el
+decreto supremo de Justicia y Transportes N&#186; 130/1984,
+deber&#225;n cumplir con las mismas exigencias indicadas en los
+art&#237;culos precedentes. Adicionalmente, sin embargo, deber&#225;
+consignarse en el &#225;ngulo inferior derecho n&#250;mero de
+duplicado que corresponde con la letra D m&#225;s la cifra
+respectiva, seg&#250;n corresponda al primer duplicado, o uno
+posterior. Las letras ser&#225;n del tipo indicado en el
+art&#237;culo 7&#186;, de un alto de 5 mm. y un ancho del trazo de
+acuerdo con el tipo de letra con un margen de variaci&#243;n del
+5%.
+
+</Texto>
+      <Metadatos>
+        <NombreParte presente="si">8 </NombreParte>
+        <TituloParte presente="no">&#160;</TituloParte>
+        
+      </Metadatos>
+    </EstructuraFuncional>
+    <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2015-04-17" derogado="no derogado" idParte="9589806">
+      <Texto>     Art&#237;culo 9&#186;.- No obstante lo se&#241;alado en el
+art&#237;culo 1&#186; anterior, los veh&#237;culos motorizados de dos o
+tres ruedas, que hayan recibido en su proceso de
+inscripci&#243;n en el Registro de Veh&#237;culos Motorizados dos
+placas patentes, deber&#225;n llevar ambas, delantera y trasera.
+     En todo caso, los propietarios de los veh&#237;culos
+se&#241;alados en el inciso anterior, podr&#225;n optar al canje de
+sus dos placas patentes por una que re&#250;na las
+caracter&#237;sticas indicadas en la letra B del art&#237;culo 7&#186;
+del presente decreto, lo que les permitir&#225; llevar una sola
+placa patente &#250;nica trasera. Esta nueva placa patente
+&#250;nica mantendr&#225; inalterable el c&#243;digo original asignado
+al veh&#237;culo. Para el cambio de placas antes indicado, ser&#225;
+requisito entregar las dos placas anteriores o, en el caso
+de extrav&#237;o, hurto o destrucci&#243;n de una o ambas placas, el
+interesado deber&#225; dejar una constancia previa del hecho en
+Carabineros de Chile y acreditarlo junto a la solicitud,
+acompa&#241;ando copia de ella, donde conste el c&#243;digo de la
+placa y la causa de la no entrega.
+     El canje de placas patentes antes se&#241;alado se
+realizar&#225; de acuerdo al siguiente calendario:
+
+     D&#237;a     Lunes   Martes   Mi&#233;rcoles   Jueves   Viernes
+     D&#237;gito   0-1      2-3       4-5        6-7      8-9</Texto>
+      <Metadatos>
+        <NombreParte presente="si">9 </NombreParte>
+        <TituloParte presente="no">&#160;</TituloParte>
+        
+      </Metadatos>
+    </EstructuraFuncional>
+    <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2026-01-16" derogado="no derogado" idParte="10578919">
+      <Texto>     Art&#237;culo 9&#186; bis.- La confecci&#243;n de las distintas
+placas patente &#250;nicas de veh&#237;culos motorizados reguladas
+en el presente reglamento, ser&#225; realizada por quien
+determine el Servicio de Registro Civil e Identificaci&#243;n
+conforme a sus facultades, y de acuerdo al procedimiento y
+al marco normativo aplicable.</Texto>
+      <Metadatos>
+        <NombreParte presente="si">9 BIS</NombreParte>
+        <TituloParte presente="no">&#160;</TituloParte>
+        
+      </Metadatos>
+    </EstructuraFuncional>
+    <EstructuraFuncional transitorio="no transitorio" tipoParte="Art&#237;culo" fechaVersion="2021-05-17" derogado="no derogado" idParte="8934541">
+      <Texto>
+     Art&#237;culo Transitorio: Las exigencias establecidas en
+el inciso final del art&#237;culo 3&#186; del D.S. N&#186; 53 de 1984,
+en el caso de los veh&#237;culos a que se refiere el inciso
+segundo del art&#237;culo 2&#186; transitorio de la ley 19.872,
+deber&#225;n ser cumplidas, dentro del plazo de un a&#241;o a contar
+de la fecha de entrada en vigencia de esa misma ley.
+     
+
+
+
+</Texto>
+      <Metadatos>
+        <NombreParte presente="si">TRANSITORIO</NombreParte>
+        <TituloParte presente="no">&#160;</TituloParte>
+        
+      </Metadatos>
+    </EstructuraFuncional>
+  </EstructurasFuncionales>
+  <Promulgacion fechaVersion="1984-05-29" derogado="no derogado">
+    <Texto>     An&#243;tese, t&#243;mese raz&#243;n y publ&#237;quese.- AUGUSTO
+PINOCHET UGARTE, Capit&#225;n General, Presidente de la
+Rep&#250;blica.- Enrique Escobar Rodr&#237;guez, General de Brigada
+A&#233;rea, Ministro de Transportes y Telecomunicaciones.
+     Lo que transcribo para su conocimiento.- Saluda a Ud.-
+Patricia Mu&#241;oz Villela, Jefe Depto. Administrativo. </Texto>
+  </Promulgacion>
+  
+</Norma>
